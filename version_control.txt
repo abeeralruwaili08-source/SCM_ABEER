@@ -1,0 +1,1 @@
+Version control matters because it tracks every change to the code, left team work in parallel without overwriting each other, make it possible to roll back mistake, and keeps a clear history of who changed what and why
